@@ -12,8 +12,6 @@
     "splash": {
       "backgroundColor": "#101411"
     },
-    "plugins": [
-      "@react-native-async-storage/async-storage"
-    ]
+    "plugins": []
   }
 }
