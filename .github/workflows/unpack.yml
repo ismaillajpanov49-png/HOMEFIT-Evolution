@@ -1,0 +1,26 @@
+name: Распаковка проекта
+
+on:
+  workflow_dispatch:
+
+jobs:
+  unpack:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Получить файлы
+        uses: actions/checkout@v4
+
+      - name: Распаковать архив
+        run: |
+          unzip -o HOMEFIT-Evolution-Source-v0.1.0.zip -d temp
+          cp -r temp/HOMEFIT-Evolution/. .
+          rm -rf temp
+          rm -f HOMEFIT-Evolution-Source-v0.1.0.zip
+
+      - name: Сохранить результат
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "github-actions[bot]@users.noreply.github.com"
+          git add -A
+          git commit -m "Распакован исходный проект"
+          git push
