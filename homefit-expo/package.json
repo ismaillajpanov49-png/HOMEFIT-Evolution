@@ -1,0 +1,22 @@
+{
+  "name": "homefit-evolution",
+  "version": "0.2.0",
+  "private": true,
+  "main": "node_modules/expo/AppEntry.js",
+  "scripts": {
+    "start": "expo start",
+    "android": "expo start --android",
+    "web": "expo start --web"
+  },
+  "dependencies": {
+    "expo": "~57.0.34",
+    "react": "19.2.3",
+    "react-native": "0.86.0",
+    "@react-native-async-storage/async-storage": "2.2.0",
+    "expo-status-bar": "~3.0.9"
+  },
+  "devDependencies": {},
+  "engines": {
+    "node": ">=22.13.0"
+  }
+}
