@@ -1,0 +1,19 @@
+{
+  "expo": {
+    "name": "HOMEFIT Evolution",
+    "slug": "homefit-evolution",
+    "version": "0.2.0",
+    "orientation": "portrait",
+    "userInterfaceStyle": "dark",
+    "android": {
+      "package": "com.homefit.evolution",
+      "versionCode": 2
+    },
+    "splash": {
+      "backgroundColor": "#101411"
+    },
+    "plugins": [
+      "@react-native-async-storage/async-storage"
+    ]
+  }
+}
